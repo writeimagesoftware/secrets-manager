@@ -1,4 +1,4 @@
-# __PROJECT_NAME__
+# secrets-manager
 
 Run to initialize the project:
 

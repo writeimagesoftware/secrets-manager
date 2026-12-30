@@ -3,12 +3,12 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>com.writeimagesoftware</groupId>
-  <artifactId>__PROJECT_NAME__</artifactId>
+  <artifactId>secrets-manager</artifactId>
   <version>${revision}</version>
 
-  <name>__PROJECT_NAME__</name>
-  <description>WriteImage Library __PROJECT_NAME__</description>
-  <url>https://github.com/writeimagesoftware/__PROJECT_NAME__</url>
+  <name>secrets-manager</name>
+  <description>WriteImage Library secrets-manager</description>
+  <url>https://github.com/writeimagesoftware/secrets-manager</url>
   <organization>
     <name>WriteImage Software</name>
     <url>https://writeimagesoftware.com</url>
@@ -26,8 +26,8 @@
     </developer>
   </developers>
   <scm>
-    <connection>scm:git:https://github.com/writeimagesoftware/__PROJECT_NAME__.git</connection>
-    <url>https://github.com/writeimagesoftware/__PROJECT_NAME__</url>
+    <connection>scm:git:https://github.com/writeimagesoftware/secrets-manager.git</connection>
+    <url>https://github.com/writeimagesoftware/secrets-manager</url>
   </scm>
 
   <properties>
